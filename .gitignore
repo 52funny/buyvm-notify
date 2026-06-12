@@ -1,0 +1,4 @@
+/target/
+buyvm_notify.log
+buyvm_notify.pid
+.env
